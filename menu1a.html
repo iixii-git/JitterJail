@@ -78,6 +78,25 @@
       margin-bottom: 0;
     }
 
+    /* Kompakter Video-Rahmen */
+    .jj-video-wrap {
+      max-width: 540px;
+      margin: 1.5rem auto 0;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--jj-border);
+      background: #0f172a;
+      box-shadow: 0 10px 26px -6px rgba(15, 23, 42, 0.14);
+    }
+
+    .jj-video-wrap video {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 300px;
+      object-fit: contain;
+    }
+
     .jj-block {
       padding: 0 2.75rem 2.25rem;
     }
@@ -506,6 +525,14 @@
       <p class="jj-lead">
         In wenigen Minuten einsatzbereit – ohne Löten und ohne Vorkenntnisse. Controller besorgen, anstecken und die Firmware direkt im Browser installieren.
       </p>
+
+      <!-- Demo-Video -->
+      <div class="jj-video-wrap">
+        <video controls preload="metadata" playsinline>
+          <source src="JitterJail_crop.mp4" type="video/mp4">
+          Dein Browser unterstützt das Video-Tag nicht.
+        </video>
+      </div>
     </div>
 
     <!-- Schritte -->
@@ -532,7 +559,7 @@
                 <div class="jj-controller-name">M5 Atom-S3</div>
                 <div class="jj-controller-sub">Kompakter Würfel mit USB-C</div>
               </div>
-              <a href="https://link.amazon/B01T3ArYU" target="_blank" rel="nofollow noopener noreferrer" class="jj-amz-btn">
+              <a href="https://link.amazon/B0fQ6eozP" target="_blank" rel="nofollow noopener noreferrer" class="jj-amz-btn">
                 Bei Amazon ansehen*
               </a>
             </div>
@@ -546,7 +573,7 @@
                 <div class="jj-controller-name">M5 Stamp-S3</div>
                 <div class="jj-controller-sub">Ultrakompakt mit USB-C</div>
               </div>
-              <a href="https://link.amazon/B0go7LwoA" target="_blank" rel="nofollow noopener noreferrer" class="jj-amz-btn">
+              <a href="https://link.amazon/B072GC9rU" target="_blank" rel="nofollow noopener noreferrer" class="jj-amz-btn">
                 Bei Amazon ansehen*
               </a>
             </div>
@@ -644,7 +671,7 @@
           <div class="jj-serial-mockup" aria-label="Beispiel der Browser-Auswahlliste für serielle Ports">
             <div class="jj-serial-title">iixii-git.github.io möchte eine Verbindung mit einem seriellen Port herstellen</div>
             <div class="jj-serial-list">
-              <div class="jj-serial-highlight">USB JTAG/serial debug unit (COMx)  ← Dein Controller</div>
+              <div class="jj-serial-highlight">USB JTAG/serial debug unit (COMx)  ← Dein Controller</div>
               <div>Bluetooth-Peripheriegerät (COM4)</div>
               <div>Bluetooth-Peripheriegerät (COM6) – gekoppelt</div>
             </div>
