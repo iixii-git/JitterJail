@@ -78,6 +78,25 @@
       margin-bottom: 0;
     }
 
+    /* Compact Video Wrapper */
+    .jj-video-wrap {
+      max-width: 540px;
+      margin: 1.5rem auto 0;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--jj-border);
+      background: #0f172a;
+      box-shadow: 0 10px 26px -6px rgba(15, 23, 42, 0.14);
+    }
+
+    .jj-video-wrap video {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 300px;
+      object-fit: contain;
+    }
+
     .jj-block {
       padding: 0 2.75rem 2.25rem;
     }
@@ -506,6 +525,14 @@
       <p class="jj-lead">
         Ready to use in just a few minutes – no soldering and no prior experience required. Get a controller, plug it in, and install the firmware right in your browser.
       </p>
+
+      <!-- Demo Video -->
+      <div class="jj-video-wrap">
+        <video controls preload="metadata" playsinline>
+          <source src="eng_JitterJail_crop.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
     </div>
 
     <!-- Steps -->
@@ -644,7 +671,7 @@
           <div class="jj-serial-mockup" aria-label="Example browser serial port selection dialog">
             <div class="jj-serial-title">iixii-git.github.io wants to connect to a serial port</div>
             <div class="jj-serial-list">
-              <div class="jj-serial-highlight">USB JTAG/serial debug unit (COMx)  ← Your controller</div>
+              <div class="jj-serial-highlight">USB JTAG/serial debug unit (COMx)  ← Your controller</div>
               <div>Bluetooth Peripheral Device (COM4)</div>
               <div>Bluetooth Peripheral Device (COM6) – paired</div>
             </div>
