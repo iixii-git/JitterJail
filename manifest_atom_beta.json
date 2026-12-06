@@ -1,0 +1,12 @@
+{
+  "name": "JitterJail Firmware",
+  "version": "0.9.5",
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        { "path": "JitterJail_factory_atom_beta.bin", "offset": 0 }
+      ]
+    }
+  ]
+}
