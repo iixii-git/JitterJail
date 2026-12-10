@@ -1,6 +1,6 @@
 {
   "name": "JitterJail Firmware",
-  "version": "0.9.4",
+  "version": "0.9.6 M5Atom",
   "builds": [
     {
       "chipFamily": "ESP32-S3",

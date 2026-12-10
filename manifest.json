@@ -1,11 +1,11 @@
 {
   "name": "JitterJail Firmware",
-  "version": "0.9.4",
+  "version": "0.9.6 M5Stamp",
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "parts": [
-        { "path": "JitterJail_factory.bin", "offset": 0 }
+        { "path": "JitterJail_factory_stamp.bin", "offset": 0 }
       ]
     }
   ]
